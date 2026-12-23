@@ -1,0 +1,27 @@
+CREDITS AND RULES FOR SHARING
+
+This bot learned to play by copying the button presses of Ripple v1.1,
+and then by playing against itself.
+
+* Ripple (c) 2026 Rolv, licensed CC BY-NC-SA 4.0
+  https://creativecommons.org/licenses/by-nc-sa/4.0/
+  What was changed: a differently built network was trained to choose the
+  same buttons as Ripple, and then trained further by self-play with other
+  rewards.
+* It practised against Ripple and against Nexto (c) Rolv-Arild Braaten,
+  Soren Nielsen and contributors, CC BY-NC-SA 4.0
+  https://github.com/Rolv-Arild/Necto
+* The idea to practise special moves from set positions came from Cronus
+  (c) 2022 devynfisher10, MIT licence. No code was copied.
+  https://github.com/devynfisher10/Cronus
+
+The brain in this folder (files/brain.bin) is shared under the same licence
+as Ripple, CC BY-NC-SA 4.0. If you pass it on: say that it learned from
+Ripple by Rolv, do not sell it, and keep the same licence. If you enter it
+in a contest: tell the others that it learned from Ripple.
+
+Other parts (full licence texts in files/licenses):
+* RLBot server, Python interface and flatbuffers (c) RLBot contributors,
+  MIT licence. https://github.com/RLBot
+* Python (c) Python Software Foundation, PSF licence
+* psutil (c) Jay Loden, Dave Daeschler, Giampaolo Rodola, BSD licence
